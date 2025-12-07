@@ -1,7 +1,7 @@
 [project]
-name = "wincleaner"
+name = "cli-cleaner"
 version = "0.1.0"
-description = "Add your description here"
+description = "Simple way to cleanup your pc temp files"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
