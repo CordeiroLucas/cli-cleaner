@@ -23,29 +23,25 @@ This project uses the [`uv`](github.com) package manager for speed and efficienc
 
     ```bash
     # On Windows, you can use pipx
-    pip install pipx
-    pipx install uv
+    pip install uv
     ```
 
 2.  **Clone this repository (or save the script locally):**
 
     ```bash
-    git clone github.com
-    cd win-temp-cleaner
+    git clone https://github.com/CordeiroLucas/cli-cleaner.git
+    cd cli-cleaner
     ```
 
 3.  **Set up a virtual environment and install dependencies using `uv`:**
 
     ```bash
-    # Create a virtual environment
-    uv venv venv
+    # Create a virtual environment and install the dependencies
+    uv sync
 
     # Activate the virtual environment
     # On Windows (Command Prompt):
     .\venv\Scripts\activate
-
-    # Install the required package (Typer includes Rich for UI features)
-    uv pip install "typer[all]"
     ```
 
 ## Usage
@@ -55,3 +51,4 @@ Run the script from your terminal within the activated environment:
 ```bash
 python temp_cleaner.py --help
 ```
+
