@@ -38,7 +38,6 @@ def clean(
             echo("Operation aborted by user.")
             raise typer.Abort()
 
-    echo(all_temp_directories)
     # Iterate through each main temp directory found
     for temp_dir in all_temp_directories:
         items_in_dir, size_in_dir, count_in_dir = get_dir_contents_list(temp_dir)
